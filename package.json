@@ -1,0 +1,9 @@
+{
+  "name": "cordis-fe",
+  "private": true,
+  "scripts": {
+    "web": "pnpm --filter web dev",
+    "mobile": "pnpm --filter mobile start",
+    "build:web": "pnpm --filter web build"
+  }
+}
