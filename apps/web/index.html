@@ -1,10 +1,39 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>web</title>
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Cordis</title>
+    <script>
+      (function () {
+        var pref = null;
+        try {
+          pref = localStorage.getItem('cordis-theme');
+        } catch (e) {}
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        var root = document.documentElement;
+        if (pref === 'light' || pref === 'dark') {
+          root.setAttribute('data-theme', pref);
+          root.classList.toggle('dark', pref === 'dark');
+          if (meta) meta.content = pref;
+        } else {
+          root.removeAttribute('data-theme');
+          var dark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          root.classList.toggle('dark', dark);
+          if (meta) meta.content = 'light dark';
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
