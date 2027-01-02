@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="237.54" height="245.25" viewBox="0 0 237.54 245.25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_0_11" fill="white">
+<path d="M237.54 122.625C237.54 190.349 184.365 245.25 118.77 245.25C53.1751 245.25 0 190.349 0 122.625C0 54.9011 53.1751 0 118.77 0C184.365 0 237.54 54.9011 237.54 122.625Z"/>
+</mask>
+<ellipse id="&#196;&#144;&#198;&#176;&#225;&#187;&#157;ng kh&#195;&#186;c x&#225;&#186;&#161; 3" cx="118.77" cy="122.625" rx="118.77" ry="122.625" stroke-width="5" stroke="url(#paint0_linear_0_11)" mask="url(#stroke0_0_11)"/>
+<defs>
+<linearGradient id="paint0_linear_0_11" x1="-5.89684" y1="65.9779" x2="235.155" y2="204.8" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9D4EFF" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#FF7EB3" stop-opacity="0.16"/>
+</linearGradient>
+</defs>
+</svg>

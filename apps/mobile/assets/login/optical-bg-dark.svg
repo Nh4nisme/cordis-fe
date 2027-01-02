@@ -1,0 +1,27 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="705.9" height="1662.68" viewBox="0 0 705.9 1662.68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="N&#225;&#187;&#129;n quang h&#225;&#187;&#141;c">
+<rect width="390" height="844" transform="translate(179.4 455.76)" fill="url(#paint0_linear_0_21)"/>
+<ellipse id="&#195;&#129;nh t&#195;&#173;m" opacity="0.28" cx="292.5" cy="654.1" rx="292.5" ry="654.1" fill="url(#paint1_radial_0_21)"/>
+<ellipse id="&#195;&#129;nh h&#225;&#187;&#147;ng" opacity="0.28" cx="495.3" cy="1190.04" rx="206.7" ry="472.64" fill="url(#paint2_radial_0_21)"/>
+<ellipse id="&#195;&#129;nh t&#195;&#173;m d&#198;&#176;&#225;&#187;&#155;i" opacity="0.28" cx="563.55" cy="582.36" rx="142.35" ry="506.4" fill="url(#paint3_radial_0_21)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_21" x1="54.9296" y1="118.873" x2="507.575" y2="328.034" gradientUnits="userSpaceOnUse">
+<stop stop-color="#291A40"/>
+<stop offset="0.5" stop-color="#201629"/>
+<stop offset="1" stop-color="#3D2340"/>
+</linearGradient>
+<radialGradient id="paint1_radial_0_21" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(292.5 654.1) scale(292.5 654.1)">
+<stop stop-color="#9D4EFF" stop-opacity="0.37"/>
+<stop offset="1" stop-color="#9D4EFF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint2_radial_0_21" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(495.3 1190.04) scale(206.7 472.64)">
+<stop stop-color="#E07FC0" stop-opacity="0.25"/>
+<stop offset="1" stop-color="#E07FC0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint3_radial_0_21" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(563.55 582.36) scale(142.35 506.4)">
+<stop stop-color="#9D4EFF" stop-opacity="0.2"/>
+<stop offset="1" stop-color="#9D4EFF" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
